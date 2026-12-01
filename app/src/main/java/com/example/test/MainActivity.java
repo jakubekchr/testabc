@@ -1,6 +1,7 @@
 package com.example.test;
 
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
@@ -20,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
 
     private RadioButton a,b,c,d;
     private RadioButton[] radioButtons;
+    private  int akutalnepyt = 0;
     private TextView text;
     private Button button;
 
@@ -45,6 +47,15 @@ public class MainActivity extends AppCompatActivity {
         button = findViewById(R.id.button);
         utwpyt();
         wywidokpyt(0);
+        button.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+            if(akutalnepyt<pytanielista.size()-1){
+                akutalnepyt++;
+                wywidokpyt(akutalnepyt);
+            }
+            }
+        });
 
     }
     private void wywidokpyt(int ktorepyt){
@@ -60,5 +71,6 @@ public class MainActivity extends AppCompatActivity {
         pytanielista.add( new pytanie("Jezyk programowania", 1,"Angielski ","Java ","Niemicki","hTML"));
         pytanielista.add( new pytanie("Kto jest najlepszym raperem", 2,"Pila","nowacki ","Maciek","Rasztabiga,"));
     }
+
 
 }
