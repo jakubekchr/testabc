@@ -56,6 +56,9 @@ public class MainActivity extends AppCompatActivity {
             }
             }
         });
+        private boolean sprodp(int ktorepyt){
+
+        }
 
     }
     private void wywidokpyt(int ktorepyt){
