@@ -4,6 +4,23 @@ public class pytanie {
     private String trescpyt;
     private  String[] odp;
     private  int poprawna;
+
+    public String getTrescpyt() {
+        return trescpyt;
+    }
+
+    public String[] getOdp() {
+        return odp;
+    }
+
+    public int getPoprawna() {
+        return poprawna;
+    }
+
+    public boolean isCzypop() {
+        return czypop;
+    }
+
     private boolean czypop;
 
     public pytanie(String trescpyt, int poprawna, String odpA,String odpB,String odpC,String odpD) {
