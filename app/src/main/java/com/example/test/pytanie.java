@@ -23,7 +23,11 @@ public class pytanie {
 
     private boolean czypop;
 
-    public pytanie(String trescpyt, int poprawna, String odpA,String odpB,String odpC,String odpD) {
+    public void setCzypop(boolean czypop) {
+        this.czypop = czypop;
+    }
+
+    public pytanie(String trescpyt, int poprawna, String odpA, String odpB, String odpC, String odpD) {
         this.trescpyt = trescpyt;
         this.poprawna = poprawna;
         odp = new String[]{
